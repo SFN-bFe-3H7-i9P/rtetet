@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>MINIMAL WEAR — Магазин повседневной одежды</title>
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#top" class="logo" aria-label="На главную">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="2" y="2" width="28" height="28" stroke="#1A1A1A" stroke-width="2"/>
+                    <path d="M9 22V10L16 17L23 10V22" stroke="#1A1A1A" stroke-width="2" stroke-linecap="square"/>
+                </svg>
+                <span>MINIMAL WEAR</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#about" class="nav__link">О магазине</a></li>
+                    <li><a href="#catalog" class="nav__link">Каталог</a></li>
+                    <li><a href="#order" class="nav__link">Оформить заказ</a></li>
+                    <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+78005553535" class="header__phone">8 (800) 555-35-35</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero-блок -->
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <span class="badge badge--accent">Скидка 15% на первый заказ</span>
+                    <h1 class="hero__title">Базовый гардероб на каждый день</h1>
+                    <p class="hero__subtitle">
+                        Лаконичные силуэты, натуральные ткани и безупречная посадка. 
+                        Новая коллекция повседневной одежды и аксессуаров для мужчин и женщин.
+                    </p>
+                    <a href="#catalog" class="btn btn--primary">Перейти в каталог</a>
+                </div>
+                <div class="hero__image">
+                    <svg viewBox="0 0 600 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Новая коллекция одежды">
+                        <rect width="600" height="500" fill="#EAEAEA"/>
+                        <rect x="170" y="60" width="260" height="380" fill="#D5D5D5"/>
+                        <path d="M230 130 L270 110 L330 110 L370 130 L405 210 L365 225 L345 175 L345 370 L255 370 L255 175 L235 225 L195 210 Z" fill="#1A1A1A"/>
+                        <text x="300" y="420" font-family="sans-serif" font-size="14" fill="#555555" text-anchor="middle" letter-spacing="2">COLLECTION 2026</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «О магазине» -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="about__header">
+                    <h2 class="section__title">О магазине</h2>
+                    <p class="about__text">
+                        Мы создаём универсальную базовую одежду, которая легко сочетается между собой и остаётся актуальной вне сезонов. 
+                        В производстве используются дышащий хлопок, плотный футер и износостойкая фурнитура.
+                    </p>
+                </div>
+
+                <div class="features">
+                    <div class="feature-card">
+                        <svg class="feature-card__icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.8">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                        <h3 class="feature-card__title">Быстрая доставка</h3>
+                        <p class="feature-card__desc">Отправка по городу в день заказа и доставка по всей России от 2 дней.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <svg class="feature-card__icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.8">
+                            <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                            <line x1="2" y1="10" x2="22" y2="10"></line>
+                        </svg>
+                        <h3 class="feature-card__title">Удобная оплата</h3>
+                        <p class="feature-card__desc">Оплата при получении после осмотра заказа или онлайн-переводом.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <svg class="feature-card__icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.8">
+                            <path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z"></path>
+                        </svg>
+                        <h3 class="feature-card__title">Примерка перед покупкой</h3>
+                        <p class="feature-card__desc">Возможность примерить выбранные модели в торговой точке или при доставке.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <svg class="feature-card__icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.8">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            <polyline points="9 12 11 14 15 10"></polyline>
+                        </svg>
+                        <h3 class="feature-card__title">Гарантия качества</h3>
+                        <p class="feature-card__desc">Сертифицированные ткани и контроль каждого шва перед отправкой клиенту.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «Каталог коллекции» -->
+        <section id="catalog" class="catalog section">
+            <div class="container">
+                <h2 class="section__title">Каталог коллекции</h2>
+                <p class="section__subtitle">Актуальные базовые модели в наличии. Нажмите «Заказать» для быстрого оформления заявки.</p>
+
+                <div class="catalog__grid">
+                    <!-- Карточка 1 -->
+                    <article class="product-card product-card--new">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M95 115 L125 100 L175 100 L205 115 L235 170 L205 185 L190 150 L190 300 L110 300 L110 150 L95 185 L65 170 Z" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Футболка оверсайз базовая</h3>
+                            <p class="product-card__meta">100% хлопок • Белый • S–XL</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">2 490 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Футболка оверсайз базовая (2 490 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 2 -->
+                    <article class="product-card product-card--hit">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M90 110 L125 90 C135 105 165 105 175 90 L210 110 L235 240 L205 245 L190 155 L190 305 L110 305 L110 155 L95 245 L65 240 Z" fill="#1A1A1A"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Худи из плотного футера</h3>
+                            <p class="product-card__meta">Хлопок 80%, полиэстер 20% • Графит • XS–XL</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">4 990 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Худи из плотного футера (4 990 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 3 -->
+                    <article class="product-card">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M110 95 L190 95 L205 315 L162 315 L150 185 L138 315 L95 315 Z" fill="#3D3D3D"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Брюки прямого кроя</h3>
+                            <p class="product-card__meta">Костюмная ткань • Тёмно-серый • S–L</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">5 490 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Брюки прямого кроя (5 490 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 4 -->
+                    <article class="product-card product-card--new">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M85 100 L125 85 L175 85 L215 100 L240 255 L210 260 L190 155 L195 335 L105 335 L110 155 L90 260 L60 255 Z" fill="#C85A32"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Тренч демисезонный</h3>
+                            <p class="product-card__meta">Хлопок с водоотталкивающей пропиткой • Терракот</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">8 990 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Тренч демисезонный (8 990 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 5 -->
+                    <article class="product-card product-card--hit">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M95 105 L130 90 L170 90 L205 105 L230 245 L200 250 L185 150 L185 300 L115 300 L115 150 L100 250 L70 245 Z" fill="#8C8C8C"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Свитшот классический</h3>
+                            <p class="product-card__meta">100% хлопок • Меланж • XS–XL</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">3 890 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Свитшот классический (3 890 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 6 -->
+                    <article class="product-card">
+                        <div class="product-card__img">
+                            <svg viewBox="0 0 300 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="300" height="400" fill="#EAEAEA"/>
+                                <path d="M120 140 C120 100 180 100 180 140" fill="none" stroke="#1A1A1A" stroke-width="5"/>
+                                <rect x="100" y="140" width="100" height="130" fill="#1A1A1A"/>
+                            </svg>
+                        </div>
+                        <div class="product-card__body">
+                            <h3 class="product-card__title">Сумка-шоппер плотная</h3>
+                            <p class="product-card__meta">Канвас 340 г/м² • Чёрный • Универсальный</p>
+                            <div class="product-card__footer">
+                                <span class="product-card__price">1 490 ₽</span>
+                                <a href="#order" class="btn btn--outline" data-product="Сумка-шоппер плотная (1 490 ₽)">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «Оформление заказа» -->
+        <section id="order" class="order section">
+            <div class="container order__inner">
+                <div class="order__info">
+                    <h2 class="section__title">Оформление заказа</h2>
+                    <p class="order__desc">
+                        Оставьте контактные данные и укажите понравившуюся модель. Менеджер свяжется с вами в течение 15 минут 
+                        для подтверждения размера и согласования удобного времени доставки.
+                    </p>
+                    <ul class="order__steps">
+                        <li>1. Выберите модель из каталога или впишите название вручную.</li>
+                        <li>2. Укажите ваше имя и актуальный номер телефона.</li>
+                        <li>3. Дождитесь звонка менеджера для уточнения деталей.</li>
+                    </ul>
+                </div>
+
+                <form id="orderForm" class="order-form" novalidate>
+                    <div id="formAlert" class="form-alert" role="alert"></div>
+
+                    <div class="form-group">
+                        <label for="name" class="form-label">Ваше имя *</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Например, Анна" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Номер телефона *</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+7 (999) 000-00-00" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product" class="form-label">Выбранный товар и размер *</label>
+                        <select id="product" name="product" class="form-input" required>
+                            <option value="">Выберите модель из списка...</option>
+                            <option value="Футболка оверсайз базовая (2 490 ₽)">Футболка оверсайз базовая — 2 490 ₽</option>
+                            <option value="Худи из плотного футера (4 990 ₽)">Худи из плотного футера — 4 990 ₽</option>
+                            <option value="Брюки прямого кроя (5 490 ₽)">Брюки прямого кроя — 5 490 ₽</option>
+                            <option value="Тренч демисезонный (8 990 ₽)">Тренч демисезонный — 8 990 ₽</option>
+                            <option value="Свитшот классический (3 890 ₽)">Свитшот классический — 3 890 ₽</option>
+                            <option value="Сумка-шоппер плотная (1 490 ₽)">Сумка-шоппер плотная — 1 490 ₽</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment" class="form-label">Комментарий (необязательно)</label>
+                        <textarea id="comment" name="comment" class="form-input form-textarea" rows="3" placeholder="Укажите желаемый размер или способ доставки"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--full">Отправить заявку</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer id="contacts" class="footer">
+        <div class="container footer__inner">
+            <div class="footer__col">
+                <span class="footer__brand">MINIMAL WEAR</span>
+                <p class="footer__text">Магазин повседневной базовой одежды и аксессуаров.</p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__heading">Адрес и режим работы</h4>
+                <p class="footer__text">р.п. Зубова Поляна, ул. Новикова-Прибоя, д. 12</p>
+                <p class="footer__text">Ежедневно с 10:00 до 20:00</p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__heading">Контакты и соцсети</h4>
+                <p class="footer__text">Тел.: <a href="tel:+78005553535" class="footer__link">8 (800) 555-35-35</a></p>
+                <div class="footer__socials">
+                    <a href="#contacts" class="footer__link">ВКонтакте</a>
+                    <a href="#contacts" class="footer__link">Telegram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 MINIMAL WEAR. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Автоподстановка товара при клике на кнопку «Заказать»
+        document.querySelectorAll('[data-product]').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                var select = document.getElementById('product');
+                var value = this.getAttribute('data-product');
+                if (select && value) {
+                    select.value = value;
+                }
+            });
+        });
+
+        // Клиентская валидация и обработка отправки формы на JavaScript
+        var orderForm = document.getElementById('orderForm');
+        var formAlert = document.getElementById('formAlert');
+
+        orderForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            var name = document.getElementById('name').value.trim();
+            var phone = document.getElementById('phone').value.trim();
+            var product = document.getElementById('product').value.trim();
+
+            var errors = [];
+            if (!name) {
+                errors.push('Укажите ваше имя.');
+            }
+            if (!phone) {
+                errors.push('Укажите номер телефона.');
+            }
+            if (!product) {
+                errors.push('Выберите товар из каталога.');
+            }
+
+            formAlert.className = 'form-alert form-alert--visible';
+
+            if (errors.length > 0) {
+                formAlert.classList.add('form-alert--error');
+                formAlert.textContent = errors.join(' ');
+                return;
+            }
+
+            formAlert.classList.add('form-alert--success');
+            formAlert.textContent = 'Спасибо, ' + name + '! Ваша заявка на «' + product + '» принята. Менеджер свяжется с вами по номеру ' + phone + '.';
+            orderForm.reset();
+        });
+    </script>
+</body>
+</html>

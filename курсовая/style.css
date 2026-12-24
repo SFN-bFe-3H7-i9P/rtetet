@@ -1,0 +1,507 @@
+       /* Базовый сброс и переменные */
+        :root {
+            --color-bg: #FFFFFF;
+            --color-bg-alt: #F5F5F5;
+            --color-accent: #1A1A1A;
+            --color-highlight: #C85A32;
+            --color-text-muted: #595959;
+            --color-border: #E0E0E0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-accent);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        img,
+        svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        .section__title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .section__subtitle {
+            color: var(--color-text-muted);
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        /* Кнопки */
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: center;
+            border: 2px solid var(--color-accent);
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .btn--primary {
+            background-color: var(--color-accent);
+            color: var(--color-bg);
+        }
+
+        .btn--primary:hover {
+            background-color: #333333;
+            border-color: #333333;
+        }
+
+        .btn--outline {
+            background-color: transparent;
+            color: var(--color-accent);
+            padding: 10px 20px;
+            font-size: 14px;
+        }
+
+        .btn--outline:hover {
+            background-color: var(--color-accent);
+            color: var(--color-bg);
+        }
+
+        .btn--full {
+            width: 100%;
+        }
+
+        /* Шапка сайта (Flexbox) */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: var(--color-bg);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .header__inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 76px;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 18px;
+            letter-spacing: 0.05em;
+        }
+
+        .nav__list {
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav__link {
+            font-size: 15px;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .nav__link:hover {
+            color: var(--color-highlight);
+        }
+
+        .header__phone {
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        /* Главный экран (Hero) */
+        .hero {
+            background-color: var(--color-bg-alt);
+            padding: 64px 0;
+        }
+
+        .hero__inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+        }
+
+        .hero__content {
+            flex: 1;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .badge--accent {
+            background-color: var(--color-highlight);
+            color: var(--color-bg);
+        }
+
+        .hero__title {
+            font-size: 46px;
+            font-weight: 700;
+            line-height: 1.15;
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero__subtitle {
+            font-size: 17px;
+            color: var(--color-text-muted);
+            margin-bottom: 32px;
+            max-width: 520px;
+        }
+
+        .hero__image {
+            flex: 1;
+            max-width: 560px;
+        }
+
+        /* Секция «О магазине» */
+        .about__header {
+            max-width: 720px;
+            margin-bottom: 48px;
+        }
+
+        .about__text {
+            font-size: 17px;
+            color: var(--color-text-muted);
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .feature-card {
+            background-color: var(--color-bg-alt);
+            padding: 28px;
+        }
+
+        .feature-card__icon {
+            margin-bottom: 16px;
+        }
+
+        .feature-card__title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .feature-card__desc {
+            font-size: 14px;
+            color: var(--color-text-muted);
+        }
+
+        /* Каталог коллекции (CSS Grid + псевдоэлементы ::before) */
+        .catalog {
+            background-color: var(--color-bg-alt);
+        }
+
+        .catalog__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+
+        .product-card {
+            position: relative;
+            background-color: var(--color-bg);
+            border: 1px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card--new::before {
+            content: "Новинка";
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background-color: var(--color-accent);
+            color: var(--color-bg);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            z-index: 2;
+        }
+
+        .product-card--hit::before {
+            content: "Хит";
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background-color: var(--color-highlight);
+            color: var(--color-bg);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            z-index: 2;
+        }
+
+        .product-card__img {
+            aspect-ratio: 3 / 4;
+            overflow: hidden;
+            background-color: #EAEAEA;
+        }
+
+        .product-card__body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .product-card__title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .product-card__meta {
+            font-size: 13px;
+            color: var(--color-text-muted);
+            margin-bottom: 20px;
+        }
+
+        .product-card__footer {
+            margin-top: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .product-card__price {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        /* Оформление заказа */
+        .order__inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .order__desc {
+            color: var(--color-text-muted);
+            margin-bottom: 24px;
+        }
+
+        .order__steps {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .order-form {
+            background-color: var(--color-bg-alt);
+            padding: 32px;
+        }
+
+        .form-alert {
+            display: none;
+            padding: 14px 16px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .form-alert--visible {
+            display: block;
+        }
+
+        .form-alert--success {
+            background-color: #E8F5E9;
+            border-left: 4px solid #2E7D32;
+            color: #1B5E20;
+        }
+
+        .form-alert--error {
+            background-color: #FDECEA;
+            border-left: 4px solid #C85A32;
+            color: #8A2C0D;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 14px;
+            font-family: inherit;
+            font-size: 15px;
+            border: 1px solid var(--color-border);
+            background-color: var(--color-bg);
+            color: var(--color-accent);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--color-accent);
+        }
+
+        .form-textarea {
+            resize: vertical;
+        }
+
+        /* Подвал сайта (Footer) */
+        .footer {
+            background-color: var(--color-accent);
+            color: var(--color-bg);
+            padding-top: 56px;
+        }
+
+        .footer__inner {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            padding-bottom: 40px;
+        }
+
+        .footer__brand {
+            display: inline-block;
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            margin-bottom: 12px;
+        }
+
+        .footer__heading {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .footer__text {
+            font-size: 14px;
+            color: #CCCCCC;
+            margin-bottom: 6px;
+        }
+
+        .footer__socials {
+            display: flex;
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .footer__link {
+            font-size: 14px;
+            color: var(--color-bg);
+            text-decoration: underline;
+        }
+
+        .footer__bottom {
+            border-top: 1px solid #333333;
+            padding: 20px 0;
+            font-size: 13px;
+            color: #999999;
+        }
+
+        /* Адаптивность (@media) */
+        @media (max-width: 900px) {
+            .hero__inner {
+                flex-direction: column;
+                text-align: left;
+            }
+
+            .hero__title {
+                font-size: 36px;
+            }
+
+            .order__inner {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header__inner {
+                flex-wrap: wrap;
+                height: auto;
+                padding: 16px 20px;
+            }
+
+            .nav {
+                order: 3;
+                width: 100%;
+            }
+
+            .nav__list {
+                justify-content: space-between;
+                gap: 12px;
+                flex-wrap: wrap;
+            }
+
+            .section {
+                padding: 56px 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero__title {
+                font-size: 28px;
+            }
+
+            .section__title {
+                font-size: 26px;
+            }
+
+            .order-form {
+                padding: 24px 18px;
+            }
+        }
